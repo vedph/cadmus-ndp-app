@@ -1,5 +1,9 @@
 # History
 
+## 3.1.2
+
+- 2026-11-29: 🆕 added Iconclass.
+
 ## 3.1.1
 
 - 2026-11-24: updated Angular and packages.

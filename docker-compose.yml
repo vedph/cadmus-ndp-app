@@ -38,9 +38,34 @@ services:
       timeout: 5s
       retries: 5
 
+  # PostgreSQL with PostGIS, for Pleiades only. The host port is 5433, but
+  # inside the Docker network it listens on 5432 like any PostgreSQL
+  cadmus-ndp-pgis:
+    image: postgis/postgis
+    container_name: cadmus-ndp-pgis
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=postgres
+    ports:
+      - 127.0.0.1:5433:5432
+    networks:
+      - cadmus-ndp-network
+    # required by the API's depends_on condition service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    # uncomment to persist data into a volume (and the volumes section at
+    # the end); the data path is /var/lib/postgresql/data for PostgreSQL
+    # up to 17, /var/lib/postgresql from 18
+    # volumes:
+    #   - cadmus-ndp-pgis-vol:/var/lib/postgresql/data
+
   # Cadmus NDP API
   cadmus-ndp-api:
-    image: vedph2020/cadmus-ndp-api:18.1.0
+    image: vedph2020/cadmus-ndp-api:18.2.0
     container_name: cadmus-ndp-api
     ports:
       - 127.0.0.1:5172:8080
@@ -48,6 +73,8 @@ services:
       cadmus-ndp-mongo:
         condition: service_healthy
       cadmus-ndp-pgsql:
+        condition: service_healthy
+      cadmus-ndp-pgis:
         condition: service_healthy
     environment:
       - ASPNETCORE_URLS=http://+:8080
@@ -57,6 +84,8 @@ services:
       - CONNECTIONSTRINGS__INDEX=Server=cadmus-ndp-pgsql;port=5432;Database={0};User Id=postgres;Password=postgres;Include Error Detail=True
       - CONNECTIONSTRINGS__MOL=Server=cadmus-ndp-pgsql;port=5432;Database=mol;User Id=postgres;Password=postgres;Include Error Detail=True
       - CONNECTIONSTRINGS__TAXOSTORE=Server=cadmus-ndp-pgsql;port=5432;Database=taxo-ndp;User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__ICONCLASS=Server=cadmus-ndp-pgsql;port=5432;Database=iconclass;User Id=postgres;Password=postgres;Include Error Detail=True
+      - CONNECTIONSTRINGS__PLEIADES=Server=cadmus-ndp-pgis;port=5432;Database=pleiades;User Id=postgres;Password=postgres;Include Error Detail=True
       - SERILOG__CONNECTIONSTRING=mongodb://cadmus-ndp-mongo:27017/{0}-log
       - STOCKUSERS__0__PASSWORD=P4ss-W0rd!
       - SEED__DELAY=20
@@ -67,6 +96,11 @@ services:
       - TAXOSTORE__INITIALIZATIONDELAYSECONDS=120
     networks:
       - cadmus-ndp-network
+    volumes:
+      # copy bin dumps into ./pleiades-data
+      - ./pleiades-data:/var/pleiades:ro
+      # git clone https://github.com/iconclass/data in iconclass-data
+      - ./iconclass-data:/data/iconclass:ro
 
   # Cadmus NDP App
   cadmus-ndp-app:
@@ -84,3 +118,7 @@ services:
 networks:
   cadmus-ndp-network:
     driver: bridge
+
+# uncomment to persist PostGIS data (see cadmus-ndp-pgis)
+# volumes:
+#   cadmus-ndp-pgis-vol:
