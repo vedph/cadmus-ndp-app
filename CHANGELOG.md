@@ -1,5 +1,16 @@
 # History
 
+## 3.1.4
+
+- 2026-11-30: fixed dependencies (accept button in Iconclass and Pleiades dialogs).
+
+## 3.1.3
+
+- 2026-11-30:
+  - updated packages.
+  - 🆕 added Pleiades.
+  - 🐛 fixed Pleiades lookup configuration: added the missing `moreDialog` and `moreDialogConfig`, so that the More button opens the full search and the place picked there is set in the lookup. Without them only the lookup options dialog was available, which just sets filters and cannot pick a place.
+
 ## 3.1.2
 
 - 2026-11-29: 🆕 added Iconclass.

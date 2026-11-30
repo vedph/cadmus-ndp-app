@@ -5,7 +5,7 @@
   // environment-dependent settings
   window.__env.apiUrl = "http://localhost:5172/api/";
   // window.__env.biblioApiUrl = "http://localhost:60058/api/";
-  window.__env.version = "3.1.3";
+  window.__env.version = "3.1.4";
   // enable thesaurus import in thesaurus list for admins
   window.__env.thesImportEnabled = true;
   // enable history UI
@@ -20,6 +20,8 @@
   window.__env.zoteroApiKey = "TODO:YOUR_ZOTERO_KEY";
   window.__env.zoteroUserId = "TODO:YOUR_ZOTERO_USER_ID";
   window.__env.zoteroLibraryId = "TODO:YOUR_ZOTERO_LIBRARY_ID";
+  // Pleiades
+  window.__env.pleiadesUrl = "http://localhost:5172/api/";
   // UI branding: staging, dev, production (default)
   window.__env.branding = "production";
   // proxy

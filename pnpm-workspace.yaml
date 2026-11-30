@@ -48,7 +48,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-profile-editor@1.0.0 || 20.0.1 || 20.1.0'
   - '@myrmidon/cadmus-profile-import@1.0.0 || 20.0.1'
   - '@myrmidon/cadmus-refs-asserted-chronotope@12.0.0 || 12.0.2 || 12.0.4'
-  - '@myrmidon/cadmus-refs-asserted-ids@11.0.0 || 11.0.3 || 11.0.5 || 11.0.7 || 11.0.8 || 11.1.0'
+  - '@myrmidon/cadmus-refs-asserted-ids@11.0.0 || 11.0.3 || 11.0.5 || 11.0.7 || 11.0.8 || 11.1.0 || 11.1.1'
   - '@myrmidon/cadmus-refs-assertion@11.0.0 || 11.0.2 || 11.0.5 || 11.0.7'
   - '@myrmidon/cadmus-refs-biblissima-lookup@11.0.0 || 11.0.2 || 11.0.4'
   - '@myrmidon/cadmus-refs-citation@2.0.0 || 2.0.2 || 2.0.4'
@@ -103,7 +103,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-part-geo-asserted-toponyms@11.1.4 || 11.1.5'
   - '@myrmidon/cadmus-part-geo-pg@11.0.4 || 11.0.5'
   - maplibre-gl@6.7.0 || 6.8.0 || 6.11.1 || 6.11.2
-  - '@myrmidon/cadmus-refs-iconclass-lookup@0.0.3 || 0.0.5'
+  - '@myrmidon/cadmus-refs-iconclass-lookup@0.0.3 || 0.0.5 || 0.1.1'
   - marked@18.0.12 || 18.0.13 || 18.0.14 || 18.2.0 || 18.3.0
   - '@myrmidon/cadmus-part-codicology-location-ranges@0.0.1 || 0.0.2 || 0.0.3'
   - '@myrmidon/cod-layout-view@2.0.3'
@@ -116,3 +116,4 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-ui-diff@0.0.1'
   - '@myrmidon/cadmus-ui-thestaxo@0.0.2'
   - '@myrmidon/cadmus-text-segment@0.0.3'
+  - '@myrmidon/cadmus-refs-pleiades-lookup@0.2.0'

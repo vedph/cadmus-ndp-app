@@ -52,6 +52,14 @@ import {
   IconclassNotation,
   IconclassRefLookupService,
 } from '@myrmidon/cadmus-refs-iconclass-lookup';
+import {
+  PLEIADES_LOOKUP_OPTIONS_DIALOG_CONFIG,
+  PLEIADES_QUERY_DIALOG_CONFIG,
+  PleiadesLookupOptionsComponent,
+  PleiadesQueryDialogComponent,
+  PleiadesRefLookupService,
+  PleiadesSearchResult,
+} from '@myrmidon/cadmus-refs-pleiades-lookup';
 
 // cadmus
 import { AppRepository } from '@myrmidon/cadmus-state';
@@ -186,6 +194,22 @@ export class App implements OnInit, OnDestroy {
         // the More button opens the Iconclass builder
         moreDialog: IconclassBuilderDialogComponent,
         moreDialogConfig: ICONCLASS_BUILDER_DIALOG_CONFIG,
+      },
+      // Pleiades
+      {
+        name: 'Pleiades',
+        iconUrl: '/img/pleiades128.png',
+        description: 'Pleiades gazetteer of ancient places',
+        label: 'ID',
+        service: inject(PleiadesRefLookupService),
+        itemIdGetter: (item: PleiadesSearchResult) => item?.id,
+        itemLabelGetter: (item: PleiadesSearchResult) => item?.name,
+        // the settings button opens the lookup filters (no place is picked)
+        optDialog: PleiadesLookupOptionsComponent,
+        optDialogConfig: PLEIADES_LOOKUP_OPTIONS_DIALOG_CONFIG,
+        // the More button opens the full Pleiades search to pick a place
+        moreDialog: PleiadesQueryDialogComponent,
+        moreDialogConfig: PLEIADES_QUERY_DIALOG_CONFIG,
       },
       // VIAF
       {
