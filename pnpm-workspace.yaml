@@ -57,7 +57,7 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-refs-doc-references@11.0.0 || 11.0.2 || 11.0.4'
   - '@myrmidon/cadmus-refs-external-ids@11.0.0 || 11.0.2 || 11.0.4'
   - '@myrmidon/cadmus-refs-historical-date@10.0.0 || 10.0.2 || 10.0.5'
-  - '@myrmidon/cadmus-refs-lookup@11.0.0 || 11.0.2 || 11.0.4 || 11.0.6 || 11.0.9 || 11.0.11'
+  - '@myrmidon/cadmus-refs-lookup@11.0.0 || 11.0.2 || 11.0.4 || 11.0.6 || 11.0.9 || 11.0.11 || 11.1.1'
   - '@myrmidon/cadmus-refs-mol-lookup@1.0.0 || 1.0.2 || 1.0.4'
   - '@myrmidon/cadmus-refs-mufi-lookup@3.0.0 || 3.0.2 || 3.0.4'
   - '@myrmidon/cadmus-refs-proper-name@11.0.0 || 11.0.2 || 11.0.5'
@@ -96,14 +96,14 @@ minimumReleaseAgeExclude:
   - '@myrmidon/cadmus-part-iconography-instructions@1.0.0'
   - '@myrmidon/cadmus-part-iconography-pg@1.0.0'
   - '@myrmidon/cadmus-ui-note-set@12.0.0 || 12.0.5'
-  - '@rollup/rollup-win32-arm64-msvc@4.62.0 || 4.63.5 || 4.64.6 || 4.64.7 || 4.64.9 || 4.65.0 || 4.68.2 || 4.68.4'
+  - '@rollup/rollup-win32-arm64-msvc@4.62.0 || 4.63.5 || 4.64.6 || 4.64.7 || 4.64.9 || 4.65.0 || 4.68.2 || 4.68.4 || 4.69.3'
   - ng-packagr@22.0.1
   - '@maplibre/ngx-maplibre-gl@22.0.0'
   - '@myrmidon/cadmus-part-geo-asserted-locations@12.1.4 || 12.1.5'
   - '@myrmidon/cadmus-part-geo-asserted-toponyms@11.1.4 || 11.1.5'
   - '@myrmidon/cadmus-part-geo-pg@11.0.4 || 11.0.5'
   - maplibre-gl@6.7.0 || 6.8.0 || 6.11.1 || 6.11.2
-  - '@myrmidon/cadmus-refs-iconclass-lookup@0.0.3 || 0.0.5 || 0.1.1'
+  - '@myrmidon/cadmus-refs-iconclass-lookup@0.0.3 || 0.0.5 || 0.1.1 || 0.1.2'
   - marked@18.0.12 || 18.0.13 || 18.0.14 || 18.2.0 || 18.3.0
   - '@myrmidon/cadmus-part-codicology-location-ranges@0.0.1 || 0.0.2 || 0.0.3'
   - '@myrmidon/cod-layout-view@2.0.3'

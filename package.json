@@ -1,6 +1,6 @@
 {
   "name": "cadmus-ndp-app",
-  "version": "3.1.4",
+  "version": "3.1.5",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -25,10 +25,9 @@
     "build:libs": "node scripts/build-libs.mjs"
   },
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "dependencies": {
     "3d-force-graph": "^1.80.3",
-    "@angular/animations": "^22.3.0",
     "@angular/cdk": "^22.3.0",
     "@angular/common": "^22.3.0",
     "@angular/compiler": "^22.3.0",
@@ -36,7 +35,6 @@
     "@angular/forms": "^22.3.0",
     "@angular/material": "^22.3.0",
     "@angular/platform-browser": "^22.3.0",
-    "@angular/platform-browser-dynamic": "^22.3.0",
     "@angular/router": "^22.3.0",
     "@auth0/angular-jwt": "^5.2.0",
     "@jean-merelis/ngx-monaco-editor": "^21.0.0",
@@ -104,8 +102,8 @@
     "@myrmidon/cadmus-refs-doc-references": "^11.0.4",
     "@myrmidon/cadmus-refs-external-ids": "^11.0.4",
     "@myrmidon/cadmus-refs-historical-date": "^10.0.5",
-    "@myrmidon/cadmus-refs-iconclass-lookup": "^0.1.1",
-    "@myrmidon/cadmus-refs-lookup": "^11.1.0",
+    "@myrmidon/cadmus-refs-iconclass-lookup": "^0.1.2",
+    "@myrmidon/cadmus-refs-lookup": "^11.1.1",
     "@myrmidon/cadmus-refs-mol-lookup": "^1.0.4",
     "@myrmidon/cadmus-refs-mufi-lookup": "^3.0.4",
     "@myrmidon/cadmus-refs-pleiades-lookup": "^0.2.0",
@@ -149,7 +147,7 @@
     "force-graph": "^1.52.1",
     "jsondiffpatch": "^0.7.7",
     "maplibre-gl": "^6.20.0",
-    "marked": "^18.3.0",
+    "marked": "^18.4.0",
     "monaco-editor": "^0.47.0",
     "ngx-echarts": "^22.0.0",
     "ngx-markdown": "^22.1.1",
@@ -169,6 +167,6 @@
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
-    "@rollup/rollup-win32-arm64-msvc": "^4.69.0"
+    "@rollup/rollup-win32-arm64-msvc": "^4.69.3"
   }
 }

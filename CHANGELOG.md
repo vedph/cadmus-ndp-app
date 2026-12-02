@@ -1,5 +1,9 @@
 # History
 
+## 3.1.5
+
+- 2026-12-02: updated packages (lookup fixes).
+
 ## 3.1.4
 
 - 2026-11-30: fixed dependencies (accept button in Iconclass and Pleiades dialogs).
