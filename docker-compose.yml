@@ -104,7 +104,7 @@ services:
 
   # Cadmus NDP App
   cadmus-ndp-app:
-    image: vedph2020/cadmus-ndp-app:3.1.5
+    image: vedph2020/cadmus-ndp-app:3.1.6
     container_name: cadmus-ndp-app
     ports:
       - 127.0.0.1:4200:80
