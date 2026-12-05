@@ -34,6 +34,17 @@
     }
     <!-- graph menu -->
     @if (logged()) {
+    <button
+      type="button"
+      mat-button
+      routerLink="/facets/graph"
+      matTooltip="Overview of the defined items and parts"
+    >
+      Facets
+    </button>
+    }
+    <!-- graph menu -->
+    @if (logged()) {
     <button type="button" mat-button routerLink="/graph">Graph</button>
     }
     <!-- stats menu -->

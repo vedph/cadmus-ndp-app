@@ -1,6 +1,6 @@
 {
   "name": "cadmus-ndp-app",
-  "version": "3.1.5",
+  "version": "3.1.6",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -25,17 +25,17 @@
     "build:libs": "node scripts/build-libs.mjs"
   },
   "private": true,
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "dependencies": {
     "3d-force-graph": "^1.80.3",
-    "@angular/cdk": "^22.3.0",
-    "@angular/common": "^22.3.0",
-    "@angular/compiler": "^22.3.0",
-    "@angular/core": "^22.3.0",
-    "@angular/forms": "^22.3.0",
-    "@angular/material": "^22.3.0",
-    "@angular/platform-browser": "^22.3.0",
-    "@angular/router": "^22.3.0",
+    "@angular/cdk": "^22.3.2",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/material": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/router": "^22.3.2",
     "@auth0/angular-jwt": "^5.2.0",
     "@jean-merelis/ngx-monaco-editor": "^21.0.0",
     "@maplibre/ngx-maplibre-gl": "^22.3.1",
@@ -52,7 +52,7 @@
     "@myrmidon/cadmus-graph-pg": "^20.0.1",
     "@myrmidon/cadmus-graph-pg-ex": "^20.0.1",
     "@myrmidon/cadmus-graph-ui": "^20.0.2",
-    "@myrmidon/cadmus-graph-ui-ex": "^20.0.2",
+    "@myrmidon/cadmus-graph-ui-ex": "^20.0.3",
     "@myrmidon/cadmus-item-editor": "^20.2.0",
     "@myrmidon/cadmus-item-list": "^20.1.1",
     "@myrmidon/cadmus-item-search": "^20.0.3",
@@ -92,6 +92,7 @@
     "@myrmidon/cadmus-profile-core": "^20.0.1",
     "@myrmidon/cadmus-profile-editor": "^20.1.0",
     "@myrmidon/cadmus-profile-import": "^20.0.1",
+    "@myrmidon/cadmus-profile-view": "^20.0.0",
     "@myrmidon/cadmus-refs-asserted-chronotope": "^12.1.0",
     "@myrmidon/cadmus-refs-asserted-ids": "^11.1.1",
     "@myrmidon/cadmus-refs-assertion": "^11.0.7",
@@ -146,7 +147,7 @@
     "echarts": "^6.1.0",
     "force-graph": "^1.52.1",
     "jsondiffpatch": "^0.7.7",
-    "maplibre-gl": "^6.20.0",
+    "maplibre-gl": "^6.21.0",
     "marked": "^18.4.0",
     "monaco-editor": "^0.47.0",
     "ngx-echarts": "^22.0.0",
@@ -160,13 +161,13 @@
   "devDependencies": {
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.3.0",
-    "@angular/localize": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
+    "@angular/localize": "^22.3.2",
     "jsdom": "^30.1.3",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
-    "@rollup/rollup-win32-arm64-msvc": "^4.69.3"
+    "@rollup/rollup-win32-arm64-msvc": "^4.70.0"
   }
 }
